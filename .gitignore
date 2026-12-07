@@ -1,0 +1,20 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment and hosting state
+.env*
+!.env.example
+.vercel/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+.idea/
+.vscode/

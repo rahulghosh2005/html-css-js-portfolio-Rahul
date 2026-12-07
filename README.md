@@ -1,28 +1,36 @@
-# Rahul OS
+# Rahul Ghosh — Portfolio
 
-A retro desktop portfolio built with plain HTML, CSS, and JavaScript.
+A white, archival portfolio for software, visual direction, and motion. Built with Next.js App Router, React, TypeScript, and Tailwind CSS. Profile content lives in `src/data/portfolio.ts` and project notes in `src/data/case-studies.ts`; original media lives in `public/media`.
 
-## Local preview
+## Local development
+
+Use Node.js 22 LTS and npm.
 
 ```sh
-python3 dev_server.py
+npm ci
+npm run dev -- --port 3000
 ```
 
-Open http://localhost:8000. The preview refreshes when `index.html`, `styles.css`, or `app.js` changes. No build step or package install is required.
+Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type to filter, use Up/Down to select, and Enter to open. Engineering entries navigate to `/work/[id]`; visual entries open the media viewer. Tab reaches each link and control. Escape closes either dialog and returns focus. The viewer supports Left/Right navigation; native video controls retain their keyboard shortcuts.
 
-- `index.html`: portfolio content and desktop structure.
-- `styles.css`: colors, window styling, and responsive layouts.
-- `app.js`: windows, search, drawing, and the sketchbook.
+## Verify a release
 
-## Desktop controls
+```sh
+npm run typecheck
+npm run build
+npm run start -- --port 3000
+```
 
-Open apps from the top bar or Start menu. Drag a title bar to move a window; double-click to maximize or restore it. Minimized windows stay in the taskbar.
+Stop the development server before starting production on the same port. Check desktop and mobile layouts, both portfolio views, project links, search, the visual viewer, keyboard focus, and video playback. Image assets use Next.js optimization. The archival viewer has native video controls; the table includes a muted loop. Motion respects the reduced-motion preference.
 
-- **B**: toggle the brush.
-- **E**: toggle the eraser; the size selector controls either tool, starting at 1px.
-- **Z**: undo a stroke or clear operation.
-- **Ctrl/Cmd + K**: search the portfolio.
-- **Enter / Shift + Enter**: next / previous search match.
-- **Escape**: exit drawing, dismiss Start, or clear a focused search.
+## Prepare for Vercel
 
-Saved drawings appear in **Digital Art → Your work** during the current tab session (including refreshes), download as PNGs, and persist in this browser's sketchbook, up to eight sketches. The current canvas survives resizing; undo history resets on resize. Add gallery items with `addArtItem(imageSrc, title, description)` in `app.js`.
+1. Review the content and media, then commit and push the project to your Git provider when ready. Generated output, dependencies, local environment files, and Vercel state are ignored.
+2. Import that repository into Vercel. Select the **Next.js** preset with this directory as the project root. Use `npm ci` to install and `npm run build` to build; keep the preset output directory.
+3. Set Node.js to 22.x. No API keys or backend services are required.
+4. Optionally set `NEXT_PUBLIC_SITE_URL` to the real public origin, including `https://`, once assigned. This configures the metadata base without hardcoding a speculative domain. Set it separately for environments where appropriate, and rebuild after changing it.
+5. Review the preview deployment, then assign the production domain and publish when ready.
+
+GitHub is confirmed as `github.com/rahulghosh2005`. Yuunme links to its project archive until a preferred external brand URL is supplied. The supplied MNP title remains “Incoming” for Summer 2026; update the profile data when the final role wording is available.
+
+Google fonts are fetched during the build, so the build environment needs network access. Use a normal Next.js deployment rather than static export to retain image optimization. This repository preparation does not itself deploy or publish anything.
