@@ -24,7 +24,7 @@ export function ProfileSection() {
           >
             <strong>Building BTR Events in Calgary, Alberta</strong>
           </a>{" "}
-          (a rave event I organize), and{" "}
+          (a rave event I help organize), and{" "}
           <a
             href={SITE.functionUrl}
             target="_blank"

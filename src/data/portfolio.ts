@@ -267,7 +267,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     period: "2026 to Present",
     role: "Organizer",
     organization: "BTR",
-    detail: "Organizing BTR, a rave event in Calgary, Alberta.",
+    detail: "BTR is a rave event in Calgary, Alberta that I help organize.",
     tag: "EVENTS",
   },
   {

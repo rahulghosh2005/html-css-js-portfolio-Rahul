@@ -54,7 +54,7 @@ export function Hero({ onPlayReel }: { onPlayReel: () => void }) {
                 <a href={SITE.btrUrl} target="_blank" rel="noopener noreferrer">
                   <strong>Building BTR Events in Calgary, Alberta</strong> ↗
                 </a>{" "}
-                (a rave event I organize) ·{" "}
+                (a rave event I help organize) ·{" "}
                 <a href={SITE.functionUrl} target="_blank" rel="noopener noreferrer">
                   <strong>Building Function in Toronto, Ontario</strong> ↗
                 </a>{" "}
