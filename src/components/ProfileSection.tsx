@@ -6,8 +6,7 @@ export function ProfileSection() {
       <div className="profile-intro">
         <h2>About me.</h2>
         <p>
-          I’m Rahul, studying Computer Science (AI) with a Finance minor at the University of
-          Alberta. I run my clothing brand{" "}
+          I’m Rahul, a Computer Science and Business student at the University of Alberta. I run my clothing brand{" "}
           <a
             href={SITE.yuunmeUrl}
             target="_blank"
@@ -42,9 +41,7 @@ export function ProfileSection() {
             University of Alberta
             <br />
             <span>
-              BSc Computer Science (AI)
-              <br />
-              Finance minor
+              Computer Science &amp; Business
             </span>
           </p>
         </div>

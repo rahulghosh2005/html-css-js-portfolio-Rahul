@@ -26,7 +26,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 const title = "Rahul Ghosh | Portfolio";
 const description =
-  "Hi my name is Rahul. I like to build things i find cool. CS (AI) at UAlberta, founder of Yuunme, organizing BTR in Calgary, and founding member of Function in Toronto.";
+  "Hi my name is Rahul. I like to build things i find cool. Computer Science & Business student at UAlberta, founder of Yuunme, organizing BTR in Calgary, and founding member of Function in Toronto.";
 // Set the real public origin at deployment; local builds do not invent a domain.
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 const metadataBase = siteUrl ? new URL(siteUrl) : undefined;

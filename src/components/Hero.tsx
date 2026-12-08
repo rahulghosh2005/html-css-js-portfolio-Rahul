@@ -43,7 +43,7 @@ export function Hero({ onPlayReel }: { onPlayReel: () => void }) {
 
           <div className="hero-bottom">
             <div className="hero-bio-lines">
-              <p>CS (AI) &amp; Finance at UAlberta.</p>
+              <p>Computer Science &amp; Business at UAlberta.</p>
               <p>
                 Founder &amp; Creative Director of{" "}
                 <a href={SITE.yuunmeUrl} target="_blank" rel="noopener noreferrer">
