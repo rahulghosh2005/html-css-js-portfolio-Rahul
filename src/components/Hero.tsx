@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import Image from "next/image";
 import { SITE } from "@/data/portfolio";
@@ -14,7 +15,7 @@ export function Hero({ onPlayReel }: { onPlayReel: () => void }) {
             I like to build{" "}
             <a href="#visual" className="inline-art" aria-label="Explore Yuunme artwork">
               <Image
-                src="/media/yuunme-tokyo-popup.jpg"
+                src={asset("/media/yuunme-tokyo-popup.jpg")}
                 alt="Yuunme Tokyo pop-up poster"
                 width={58}
                 height={72}
@@ -29,7 +30,7 @@ export function Hero({ onPlayReel }: { onPlayReel: () => void }) {
               aria-label="Play In-Flight Motion Study"
             >
               <Image
-                src="/media/animation-thumbnail.jpg"
+                src={asset("/media/animation-thumbnail.jpg")}
                 alt="In-Flight motion study"
                 width={92}
                 height={64}

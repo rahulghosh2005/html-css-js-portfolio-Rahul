@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export type WorkCategory = "Engineering" | "Art direction" | "Startups" | "Music";
 
 export interface CaseStudy {
@@ -16,12 +17,12 @@ export interface CaseStudy {
 }
 
 const tokyo = {
-  src: "/media/yuunme-tokyo-popup.jpg",
+  src: asset("/media/yuunme-tokyo-popup.jpg"),
   alt: "Yuunme Tokyo pop-up poster",
   caption: "Tokyo · April 29, 2026 · Event poster",
 };
 const vancouver = {
-  src: "/media/yuunme-vancouver-popup.jpg",
+  src: asset("/media/yuunme-vancouver-popup.jpg"),
   alt: "Yuunme Vancouver pop-up poster",
   caption: "Vancouver · August 15 to 16, 2026 · Yuunme × Baldylox",
 };
@@ -91,7 +92,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "Music",
     discipline: "Song I made · 30s snippet",
     status: "Vexxed.wav · Preview",
-    audioSrc: "/media/vexxed-30s.m4a",
+    audioSrc: asset("/media/vexxed-30s.m4a"),
     description: "First 30 second snippet of a song I made called Vexxed.",
     tools: ["Music Production", "Audio", "30s Snippet"],
     notes: [
@@ -111,7 +112,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     instagramEmbedUrl: "https://www.instagram.com/reel/DYLqVQnJQ_M/embed/",
     images: [
       {
-        src: "/media/tokyo-popup-reel-thumb.jpg",
+        src: asset("/media/tokyo-popup-reel-thumb.jpg"),
         alt: "Yuunme Tokyo pop-up recap film with Login.jp at Ten Cups Shibuya",
         caption: "Shibuya, Tokyo · Ten Cups · curated with Login.jp",
       },

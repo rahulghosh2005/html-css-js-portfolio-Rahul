@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import { useLayoutEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -75,7 +76,7 @@ function PlateViewer({ initialIndex, onClose }: { initialIndex: number; onClose:
         </div>
         <footer className="grid shrink-0 gap-3 border-t border-neutral-200 pt-4 text-xs leading-relaxed text-neutral-500 sm:grid-cols-2">
           <p id="plate-description" className="max-w-xl">{plate.description}</p>
-          <div className="sm:text-right"><p>{plate.location} · {plate.date}</p><p>{plate.medium}</p>{plate.type === "image" && <a className="mt-2 inline-block text-neutral-900 underline underline-offset-4" href={`/work/${plate.id}`}>View project notes ↗</a>}<p className="mt-2 text-[11px]">← → Browse · Esc Close</p></div>
+          <div className="sm:text-right"><p>{plate.location} · {plate.date}</p><p>{plate.medium}</p>{plate.type === "image" && <a className="mt-2 inline-block text-neutral-900 underline underline-offset-4" href={asset(`/work/${plate.id}`)}>View project notes ↗</a>}<p className="mt-2 text-[11px]">← → Browse · Esc Close</p></div>
         </footer>
       </div>
     </dialog>

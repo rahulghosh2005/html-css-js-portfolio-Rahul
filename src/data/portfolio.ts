@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export type ProjectCategory = "All" | "AI & Systems" | "Product" | "Creative Tech" | "Music";
 
 export interface Project {
@@ -249,7 +250,7 @@ export const VISUAL_PLATES: VisualPlate[] = [
     description:
       "Poster I made for Yuunme’s Shibuya pop-up at Ten Cups with clothes, a photobooth, and live DJs.",
     type: "image",
-    src: "/media/yuunme-tokyo-popup.jpg",
+    src: asset("/media/yuunme-tokyo-popup.jpg"),
     aspect: "portrait",
     dimensions: "1440 × 1920 PX",
   },
@@ -264,7 +265,7 @@ export const VISUAL_PLATES: VisualPlate[] = [
     description:
       "Poster for our two-day Yuunme × Baldylox pop-up across North Vancouver and East Pender St.",
     type: "image",
-    src: "/media/yuunme-vancouver-popup.jpg",
+    src: asset("/media/yuunme-vancouver-popup.jpg"),
     aspect: "square",
     dimensions: "3000 × 3000 PX",
   },
@@ -278,8 +279,8 @@ export const VISUAL_PLATES: VisualPlate[] = [
     medium: "Animation",
     description: "12-second glitch animation loop set inside airplane seatback screens.",
     type: "video",
-    src: "/media/animation.mp4",
-    poster: "/media/animation-thumbnail.jpg",
+    src: asset("/media/animation.mp4"),
+    poster: asset("/media/animation-thumbnail.jpg"),
     aspect: "cinema",
     dimensions: "904 × 718 PX · MP4",
   },

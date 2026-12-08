@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -71,7 +72,7 @@ export function WorkIndex() {
                   {project.slug === "airkeys" && (
                     <span className={styles.thumbnail}>
                       <Image
-                        src="/media/airkeys-keyboard.jpg"
+                        src={asset("/media/airkeys-keyboard.jpg")}
                         alt=""
                         width={72}
                         height={54}

@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
 import { getCaseStudy } from "@/data/case-studies";
 
+export const dynamic = "force-static";
+export { generateStaticParams } from "./page";
 export const alt = "Selected work by Rahul Ghosh";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

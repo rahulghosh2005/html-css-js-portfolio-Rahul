@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
@@ -74,7 +75,7 @@ export function SoundStudio() {
 
   return (
     <section id="sound" className="studio-sound studio-width">
-      <audio ref={audioRef} src="/media/vexxed-30s.m4a" preload="metadata" />
+      <audio ref={audioRef} src={asset("/media/vexxed-30s.m4a")} preload="metadata" />
 
       {/* Left: Clean title + macOS Finder Recents Window (directly inspired by reference image) */}
       <div className="finder-collage-col">
@@ -122,10 +123,10 @@ export function SoundStudio() {
                 <WavFileIcon filename="Vexxed.wav" playing={playing} size="md" />
               </button>
 
-              <a href="/work/tokyo-popup-video" className="finder-file-btn">
+              <a href={asset("/work/tokyo-popup-video")} className="finder-file-btn">
                 <span className="finder-thumb-doc">
                   <Image
-                    src="/media/tokyo-popup-reel-thumb.jpg"
+                    src={asset("/media/tokyo-popup-reel-thumb.jpg")}
                     alt="Tokyo pop-up video with Login.jp"
                     width={84}
                     height={66}

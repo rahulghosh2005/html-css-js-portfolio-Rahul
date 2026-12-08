@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import Link from "next/link";
 import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
@@ -213,7 +214,7 @@ export function InstagramReelSpecimen({
 
 export function LiveSiteSpecimen({ url, title }: { url: string; title: string }) {
   const isGuufy = title.toLowerCase().includes("guufy") || url.includes("yuunme.com");
-  const embedSrc = isGuufy ? "/guufy-jumps.html" : url;
+  const embedSrc = isGuufy ? asset("/guufy-jumps.html") : url;
   return (
     <div className="border border-black/15 bg-white overflow-hidden">
       <div className="flex items-center justify-between px-3 py-2 bg-[#f5f5f3] border-b border-black/10">
@@ -283,7 +284,7 @@ export function VexxedAudioSpecimen() {
 
   return (
     <div className="border border-black/15 bg-[#fafaf8] p-5 flex flex-col items-center gap-4">
-      <audio ref={audioRef} src="/media/vexxed-30s.m4a" preload="metadata" />
+      <audio ref={audioRef} src={asset("/media/vexxed-30s.m4a")} preload="metadata" />
       <WavFileIcon filename="Vexxed.wav" playing={playing} size="md" />
       <div className="flex items-center gap-4">
         <button

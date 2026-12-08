@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import Image from "next/image";
 import {
@@ -462,13 +463,13 @@ function Face({ id, reduced }: { id: string; reduced: boolean }) {
       return (
         <span className={styles.print}>
           <span className={styles.tape} aria-hidden="true" />
-          <Image src="/media/yuunme-tokyo-popup.jpg" alt="" width={1440} height={1920} sizes="(max-width: 719px) 44vw, 210px" draggable={false} />
+          <Image src={asset("/media/yuunme-tokyo-popup.jpg")} alt="" width={1440} height={1920} sizes="(max-width: 719px) 44vw, 210px" draggable={false} />
         </span>
       );
     case "yuunme-vancouver":
       return (
         <span className={`${styles.print} ${styles.printMat}`}>
-          <Image src="/media/yuunme-vancouver-popup.jpg" alt="" width={3000} height={3000} sizes="(max-width: 719px) 40vw, 190px" draggable={false} />
+          <Image src={asset("/media/yuunme-vancouver-popup.jpg")} alt="" width={3000} height={3000} sizes="(max-width: 719px) 40vw, 190px" draggable={false} />
         </span>
       );
     case "crt-animation":
@@ -499,7 +500,7 @@ function TokyoReelFace() {
     <span className={styles.film}>
       <span className={styles.filmWindow} style={{ aspectRatio: "4 / 3" }}>
         <Image
-          src="/media/tokyo-popup-reel-thumb.jpg"
+          src={asset("/media/tokyo-popup-reel-thumb.jpg")}
           alt=""
           width={497}
           height={371}
@@ -540,8 +541,8 @@ function FilmFace({ reduced }: { reduced: boolean }) {
       <span className={styles.filmWindow}>
         <video
           ref={ref}
-          src="/media/animation.mp4"
-          poster="/media/animation-thumbnail.jpg"
+          src={asset("/media/animation.mp4")}
+          poster={asset("/media/animation-thumbnail.jpg")}
           muted
           loop
           playsInline
@@ -573,9 +574,9 @@ function MuseFace() {
         <span>iOS</span>
       </span>
       <span className={styles.museBoard} aria-hidden="true">
-        {clip("/media/yuunme-tokyo-popup.jpg", 1440, 1920, "48% 46%", { left: "4%", top: "8%", width: "40%", height: "68%", rotate: "-4deg" })}
-        {clip("/media/animation-thumbnail.jpg", 904, 718, "78% 40%", { left: "40%", top: "24%", width: "50%", height: "48%", rotate: "3deg" })}
-        {clip("/media/yuunme-vancouver-popup.jpg", 3000, 3000, "30% 18%", { left: "56%", top: "0%", width: "34%", height: "30%", rotate: "-2deg" })}
+        {clip(asset("/media/yuunme-tokyo-popup.jpg"), 1440, 1920, "48% 46%", { left: "4%", top: "8%", width: "40%", height: "68%", rotate: "-4deg" })}
+        {clip(asset("/media/animation-thumbnail.jpg"), 904, 718, "78% 40%", { left: "40%", top: "24%", width: "50%", height: "48%", rotate: "3deg" })}
+        {clip(asset("/media/yuunme-vancouver-popup.jpg"), 3000, 3000, "30% 18%", { left: "56%", top: "0%", width: "34%", height: "30%", rotate: "-2deg" })}
       </span>
       <span className={styles.museAppStoreBanner}>App Store in Jan 1st</span>
       <span className={styles.museTags}>web · extension · iOS</span>
@@ -592,7 +593,7 @@ function KeysCollageFace() {
   return (
     <span className={styles.keyboardCollage}>
       <Image
-        src="/media/airkeys-keyboard.jpg"
+        src={asset("/media/airkeys-keyboard.jpg")}
         alt=""
         width={640}
         height={480}
@@ -670,7 +671,7 @@ function GuufyJumpsFace() {
       </span>
       <span className={styles.liveCardViewport} style={{ background: "#245edb" }}>
         <iframe
-          src="/guufy-jumps.html?compact=1"
+          src={asset("/guufy-jumps.html?compact=1")}
           title="Guufy Jumps live thumbnail from yuunme.com"
           loading="lazy"
           tabIndex={-1}

@@ -1,4 +1,5 @@
 "use client";
+import { asset } from "@/lib/asset";
 
 import { useState } from "react";
 import { ArrowUpRight, ExternalLink, Gamepad2, Globe } from "lucide-react";
@@ -181,7 +182,7 @@ export function WorkingOnNow() {
 
           <div className="live-iframe-shell live-iframe-guufy">
             <iframe
-              src="/guufy-jumps.html?compact=1"
+              src={asset("/guufy-jumps.html?compact=1")}
               title="Guufy Jumps pulled directly from yuunme.com"
               loading="lazy"
               className={`live-iframe ${guufyInteractive ? "is-interactive" : ""}`}

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -87,7 +88,7 @@ export default async function WorkPage({ params }: Props) {
               <p className={styles.eyebrow}>Live Game · Pulled directly from yuunme.com</p>
               <div className="mt-3 border border-black/15 overflow-hidden h-[680px] bg-white">
                 <iframe
-                  src="/guufy-jumps.html"
+                  src={asset("/guufy-jumps.html")}
                   title="Guufy Jumps from yuunme.com"
                   className="w-full h-full border-0"
                 />
