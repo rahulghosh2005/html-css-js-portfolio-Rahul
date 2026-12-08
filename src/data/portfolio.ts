@@ -53,8 +53,8 @@ export const SITE = {
   instagramHandle: "@withhrah",
   instagram: "https://www.instagram.com/withhrah/",
   yuunmeUrl: "https://yuunme.com",
-  functionUrl: "https://www.whatspoppin.events",
-  btrUrl: "https://www.instagram.com/withhrah/",
+  functionUrl: "https://www.fcn.events/",
+  btrUrl: "https://www.instagram.com/btr.wave/",
 };
 
 export const PROJECTS: Project[] = [
@@ -87,14 +87,14 @@ export const PROJECTS: Project[] = [
     year: "2026",
     featured: true,
     summary:
-      "I'm a founding member of Function (whatspoppin.events), an Eventbrite alternative out of Toronto. Finding something to do on a Friday shouldn't be this hard, and hosting one shouldn't be either. That's the whole idea.",
+      "I'm a founding member of Function (fcn.events), an Eventbrite alternative out of Toronto. Finding something to do on a Friday shouldn't be this hard, and hosting one shouldn't be either. That's the whole idea.",
     architecture: [
-      "Live at whatspoppin.events for Toronto events, parties, and pop-ups",
+      "Live at fcn.events for Toronto events, parties, and pop-ups",
       "Made for the people throwing the event and the people trying to find one",
     ],
     stack: ["Startup", "Toronto", "Web Platform", "Events"],
     diagramType: "muse",
-    href: "https://www.whatspoppin.events",
+    href: "https://www.fcn.events/",
   },
   {
     id: "guufy-jumps",
@@ -260,7 +260,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: "Founding Member",
     organization: "Function",
     detail:
-      "Building Function (whatspoppin.events), an Eventbrite alternative startup based in Toronto, Ontario.",
+      "Building Function (fcn.events), an Eventbrite alternative startup based in Toronto, Ontario.",
     tag: "STARTUP",
   },
   {

@@ -78,7 +78,7 @@ export function WorkingOnNow() {
             </div>
             <div className="mac-url-pill meta-label">
               <span className="live-dot-green" aria-hidden="true" />
-              <span>whatspoppin.events</span>
+              <span>fcn.events</span>
             </div>
             <div className="live-render-controls">
               <button
@@ -93,7 +93,7 @@ export function WorkingOnNow() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="live-mini-link"
-                aria-label="Open Function at whatspoppin.events"
+                aria-label="Open Function at fcn.events"
               >
                 <ExternalLink size={13} />
               </a>
@@ -103,7 +103,7 @@ export function WorkingOnNow() {
           <div className="live-iframe-shell">
             <iframe
               src={SITE.functionUrl}
-              title="Function live site in Toronto, Ontario on whatspoppin.events"
+              title="Function live site in Toronto, Ontario on fcn.events"
               loading="lazy"
               className={`live-iframe ${functionInteractive ? "is-interactive" : ""}`}
               sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
@@ -114,10 +114,10 @@ export function WorkingOnNow() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="live-iframe-overlay"
-                aria-label="Open whatspoppin.events"
+                aria-label="Open fcn.events"
               >
                 <span>
-                  <Globe size={13} /> Open whatspoppin.events <ArrowUpRight size={13} />
+                  <Globe size={13} /> Open fcn.events <ArrowUpRight size={13} />
                 </span>
               </a>
             )}
@@ -143,7 +143,7 @@ export function WorkingOnNow() {
               rel="noopener noreferrer"
               className="meta-label live-foot-cta"
             >
-              whatspoppin.events ↗
+              fcn.events ↗
             </a>
           </div>
         </article>

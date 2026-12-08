@@ -52,7 +52,7 @@ const ITEMS: TableItem[] = [
   { id: "airkeys", no: "05", kind: "build", slug: "airkeys", title: "AirKeys", caption: "Gesture piano · playable sketch inside", verb: "Inspect & play", aria: "AirKeys, gesture piano keyboard cutout", size: "oKeys" },
   { id: "bonbon", no: "06", kind: "build", slug: "bonbon", title: "BonBon", caption: "For all my sports bettors · live jumbotron", verb: "Inspect", aria: "BonBon, animated sports bettors jumbotron", size: "oJumbotron" },
   { id: "vexxed", no: "07", kind: "build", slug: "vexxed", title: "Vexxed.wav", caption: "First 30s snippet · track I made", verb: "Play 30s snippet", aria: "Vexxed.wav, Apple untitled audio file icon", size: "oWav" },
-  { id: "function", no: "08", kind: "build", slug: "function", title: "Function", caption: "Toronto startup · whatspoppin.events", verb: "Inspect live site", aria: "Function, live render of whatspoppin.events", size: "oLiveSite" },
+  { id: "function", no: "08", kind: "build", slug: "function", title: "Function", caption: "Toronto startup · fcn.events", verb: "Inspect live site", aria: "Function, live render of fcn.events", size: "oLiveSite" },
   { id: "guufy-jumps", no: "09", kind: "build", slug: "guufy-jumps", title: "Guufy Jumps", caption: "App on yuunme.com", verb: "Inspect app", aria: "Guufy Jumps app living on yuunme.com", size: "oGame" },
   { id: "market-daemon", no: "10", kind: "build", slug: "market-daemon", title: "Market Daemon", caption: "24/7 monitor · paper trades", verb: "Inspect", aria: "Market Daemon, thermal receipt", size: "oReceipt" },
   { id: "tokyo-popup-video", no: "11", kind: "build", slug: "tokyo-popup-video", title: "Tokyo × Login.jp", caption: "Pop-up recap reel · @yuunme.calm", verb: "Watch reel", aria: "Tokyo pop-up video with Login.jp from yuunme.calm Instagram", size: "oFilm" },
@@ -642,7 +642,7 @@ function FunctionLiveFace() {
     <span className={styles.liveCard}>
       <span className={styles.liveCardBar}>
         <span className={styles.liveCardDot} />
-        <span>whatspoppin.events</span>
+        <span>fcn.events</span>
       </span>
       <span className={styles.liveCardViewport}>
         <iframe

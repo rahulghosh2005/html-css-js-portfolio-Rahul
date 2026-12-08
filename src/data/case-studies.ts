@@ -53,10 +53,10 @@ export const CASE_STUDIES: CaseStudy[] = [
     title: "Function",
     category: "Startups",
     discipline: "Eventbrite alternative · Toronto, Ontario",
-    status: "Live · whatspoppin.events",
-    liveUrl: "https://www.whatspoppin.events",
+    status: "Live · fcn.events",
+    liveUrl: "https://www.fcn.events/",
     description:
-      "I'm a founding member of Function (whatspoppin.events). It's an Eventbrite alternative out of Toronto, Ontario.",
+      "I'm a founding member of Function (fcn.events). It's an Eventbrite alternative out of Toronto, Ontario.",
     tools: ["Startup", "Toronto", "Live Web App", "Events"],
     notes: [
       {
@@ -65,7 +65,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         title: "Live now",
-        text: "Go check it out at whatspoppin.events.",
+        text: "Go check it out at fcn.events.",
       },
     ],
   },
