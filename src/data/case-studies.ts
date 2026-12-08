@@ -35,16 +35,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     discipline: "Inspiration app",
     status: "App Store · Jan 1st",
     description:
-      "An app for saving visual inspo across web, a Chrome extension, and iOS. Launching on the App Store Jan 1st.",
+      "Where all my inspo lives. Save it from the web, the Chrome extension, or your phone and actually find it again. Hits the App Store Jan 1st.",
     tools: ["React", "TypeScript", "Chrome extension", "iOS", "Supabase"],
     notes: [
       {
-        title: "One spot for references",
-        text: "MUSE connects a web workspace with a Chrome extension and an iOS app so you can clip things fast and actually find them again.",
+        title: "Why i made it",
+        text: "My references were all over the place. Screenshots, saved posts, random tabs. MUSE puts the web app, the Chrome extension, and the iOS app in one spot so nothing gets lost.",
       },
       {
         title: "App Store Jan 1st",
-        text: "Shipping the iOS version on January 1st with real-time Supabase sync.",
+        text: "The iOS app drops January 1st, synced live with Supabase.",
       },
     ],
   },
@@ -56,16 +56,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     status: "Live · whatspoppin.events",
     liveUrl: "https://www.whatspoppin.events",
     description:
-      "I’m a founding member of Function (whatspoppin.events), an Eventbrite alternative startup in Toronto, Ontario.",
+      "I'm a founding member of Function (whatspoppin.events). It's an Eventbrite alternative out of Toronto, Ontario.",
     tools: ["Startup", "Toronto", "Live Web App", "Events"],
     notes: [
       {
-        title: "Why we’re building it",
-        text: "Eventbrite feels clunky and dated. Function makes hosting and finding real Toronto events, pop-ups, and parties way smoother.",
+        title: "Why we're building it",
+        text: "Eventbrite feels clunky and old. We want finding a party, a pop-up, or anything good happening in Toronto to be easy, and hosting one to be even easier.",
       },
       {
         title: "Live now",
-        text: "Check out the live platform at whatspoppin.events.",
+        text: "Go check it out at whatspoppin.events.",
       },
     ],
   },
@@ -77,12 +77,12 @@ export const CASE_STUDIES: CaseStudy[] = [
     status: "Live on yuunme.com",
     liveUrl: "https://yuunme.com/pages/lookbook?view=arcade",
     description:
-      "guufy_jumps.exe is a playable arcade game I built directly onto my brand website yuunme.com.",
+      "guufy_jumps.exe. A little arcade game i built right into my brand's website, yuunme.com.",
     tools: ["Canvas Game", "Yuunme", "JavaScript", "Cloudflare Workers"],
     notes: [
       {
-        title: "Living on yuunme.com",
-        text: "Instead of a boring store page, people can play Guufy Jumps right on yuunme.com, climb the monthly high scores, and unlock a 10% off code if they make it to 467 m.",
+        title: "Why put a game on a store",
+        text: "Store pages are boring. On yuunme.com you can play Guufy Jumps, fight for the monthly high score, and get 10% off if you make it to 467 m.",
       },
     ],
   },
@@ -90,15 +90,15 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "vexxed",
     title: "Vexxed",
     category: "Music",
-    discipline: "Song I made · 30s snippet",
+    discipline: "Song i made · 30s snippet",
     status: "Vexxed.wav · Preview",
     audioSrc: asset("/media/vexxed-30s.m4a"),
-    description: "First 30 second snippet of a song I made called Vexxed.",
+    description: "A song i made called Vexxed. This is the first 30 seconds.",
     tools: ["Music Production", "Audio", "30s Snippet"],
     notes: [
       {
         title: "First 30 seconds",
-        text: "Hit play above to hear the opening 30 seconds straight from the session.",
+        text: "Hit play up top. Straight out of the session.",
       },
     ],
   },
@@ -118,12 +118,12 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
     ],
     description:
-      "Recap video from our Yuunme Tokyo pop-up at Ten Cups in Shibuya. Worked with Login.jp to put together the space, clothes, and live DJs.",
+      "We took Yuunme to Tokyo. This is the recap from our pop-up at Ten Cups in Shibuya, put together with Login.jp.",
     tools: ["Yuunme", "Login.jp", "Shibuya Pop-up", "Video"],
     notes: [
       {
         title: "Working with Login.jp",
-        text: "Partnered with Login.jp in Shibuya to host the pop-up at Ten Cups with clothes, a photobooth, and live DJs.",
+        text: "Teamed up with Login.jp to host it at Ten Cups. Clothes, a photobooth, and live DJs.",
       },
       {
         title: "luv yuu japan",
@@ -138,13 +138,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     discipline: "Poster",
     status: "April 29, 2026",
     description:
-      "Poster I made for Yuunme’s Tokyo pop-up at Ten Cups in Shibuya.",
+      "The poster i made for our Tokyo pop-up at Ten Cups in Shibuya.",
     tools: ["Graphic design", "Event poster", "Yuunme"],
     images: [tokyo],
     notes: [
       {
         title: "Shibuya pop-up",
-        text: "Made for our Tokyo pop-up on April 29, 2026 with clothes, a photobooth, and live DJs.",
+        text: "April 29, 2026. Clothes, a photobooth, and live DJs.",
       },
     ],
   },
@@ -155,16 +155,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     discipline: "Gesture piano",
     status: "Creative tech",
     description:
-      "A camera-tracked gesture piano that connects hand movement, sound, and TouchDesigner.",
+      "Play piano in the air. A webcam tracks your hands, turns them into notes, and drives TouchDesigner visuals while you play.",
     tools: ["Computer vision", "Hand tracking", "TouchDesigner"],
     notes: [
       {
-        title: "No hardware needed",
-        text: "AirKeys watches your hands through a webcam and turns finger motion into piano notes.",
+        title: "No keyboard needed",
+        text: "AirKeys watches your fingers through a webcam and turns every move into a note.",
       },
       {
         title: "TouchDesigner link",
-        text: "Hooked into TouchDesigner so the visuals react while you play.",
+        text: "Wired into TouchDesigner so the visuals move with the music.",
       },
     ],
   },
@@ -175,12 +175,12 @@ export const CASE_STUDIES: CaseStudy[] = [
     discipline: "Multi-agent NBA AI",
     status: "For all my sports bettors",
     description:
-      "For all my sports bettors. A multi-agent NBA betting AI where agents debate each matchup before making a pick.",
+      "For all my sports bettors. AI agents argue every NBA matchup out before BonBon makes a pick.",
     tools: ["Multi-agent AI", "Debate", "NBA analytics"],
     notes: [
       {
-        title: "Agents arguing it out",
-        text: "Instead of a single prompt, multiple agents challenge each other on stats, matchups, and lines.",
+        title: "Let them argue",
+        text: "One prompt gives you one opinion. BonBon has a few agents go back and forth on stats, matchups, and lines until something holds up.",
       },
     ],
   },
@@ -191,13 +191,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     discipline: "Poster",
     status: "August 15 to 16",
     description:
-      "Poster for our two-day Yuunme × Baldylox pop-up in Vancouver.",
+      "The poster for our two-day Yuunme × Baldylox pop-up in Vancouver.",
     tools: ["Graphic design", "Event poster", "Yuunme"],
     images: [vancouver],
     notes: [
       {
         title: "Two days in Vancouver",
-        text: "North Vancouver on Day 1 and East Pender St on Day 2.",
+        text: "Day 1 in North Vancouver, Day 2 on East Pender St.",
       },
     ],
   },
@@ -207,42 +207,12 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: "Engineering",
     discipline: "Market monitor",
     status: "Paper trading",
-    description: "A 24/7 market monitor that tests strategies with paper trades.",
+    description: "A bot that watches the market 24/7 and paper trades my strategies so i don't have to stare at charts.",
     tools: ["Python", "Market APIs", "Paper trading"],
     notes: [
       {
-        title: "Always running",
-        text: "Watches live feeds nonstop and logs simulated orders without risking real cash.",
-      },
-    ],
-  },
-  {
-    slug: "cmput-404",
-    title: "CMPUT 404 Wiki",
-    category: "Engineering",
-    discipline: "Social wiki",
-    status: "Course project",
-    description: "A Django wiki with markdown, an emoji picker, and social features.",
-    tools: ["Django", "Markdown", "Emoji", "Social"],
-    notes: [
-      {
-        title: "Wiki + social",
-        text: "Built for CMPUT 404 combining markdown authoring with social interactions.",
-      },
-    ],
-  },
-  {
-    slug: "treehacks-2027",
-    title: "TreeHacks 2027",
-    category: "Engineering",
-    discipline: "Hackathon",
-    status: "Incoming · 2027",
-    description: "Heading to TreeHacks 2027 at Stanford. More soon.",
-    tools: ["Hackathon"],
-    notes: [
-      {
-        title: "Up next",
-        text: "Will post the build here once it’s shipped.",
+        title: "Always on",
+        text: "It never stops watching. Every trade is simulated, so i can test ideas without putting real money on the line.",
       },
     ],
   },
@@ -254,13 +224,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     status: "yuunme.com",
     liveUrl: "https://yuunme.com",
     description:
-      "The streetwear brand I started. Clothes, Tokyo and Vancouver pop-ups, posters, and Guufy Jumps.",
+      "My streetwear brand. Clothes, posters, pop-ups in Tokyo and Vancouver, and a game on the website because why not.",
     tools: ["Clothing", "Posters", "Pop-ups"],
     images: [tokyo, vancouver],
     notes: [
       {
         title: "Tokyo and Vancouver",
-        text: "Two pop-ups so far, with more drops and events on the way.",
+        text: "Two pop-ups down. More drops and events coming.",
       },
     ],
   },
