@@ -2,6 +2,20 @@
 
 A white, archival portfolio for software, visual direction, and motion. Built with Next.js App Router, React, TypeScript, and Tailwind CSS. Profile content lives in `src/data/portfolio.ts` and project notes in `src/data/case-studies.ts`; original media lives in `public/media`.
 
+## Editing portfolio content
+
+| Content | Source |
+| --- | --- |
+| Contact links, project summaries used by search, visual archive entries, and experience | [src/data/portfolio.ts](src/data/portfolio.ts) |
+| Work index and project detail pages | [src/data/case-studies.ts](src/data/case-studies.ts) |
+| Images, video, and audio files | [public/media](public/media) |
+
+When adding a searchable project, add its summary to `PROJECTS` and its detail entry to `CASE_STUDIES`. Keep the project's `id` equal to the case study's `slug`: search links to `/work/<id>`, while [the work route](src/app/work/[slug]/page.tsx) generates pages from case study slugs. For example, MUSE uses `muse` in both files. Keep titles, status, and descriptions consistent when updating an existing project. Image entries in `VISUAL_PLATES` also link to project notes using their `id`, so they need a matching case study.
+
+Place new media in `public/media` and reference it with `asset("/media/filename.ext")`, following the existing data entries. The [asset helper](src/lib/asset.ts) adds the deployment base path; omit `public` from the URL. Give case study images descriptive `alt` text and a visible `caption`.
+
+After editing, run the checks in “Verify a release” below and open the affected project from search, the work index, or the visual viewer to confirm that its route and media load.
+
 ## Local development
 
 Use Node.js 22 LTS and npm.
