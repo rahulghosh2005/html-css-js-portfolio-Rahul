@@ -15,6 +15,8 @@ Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type 
 
 ## Verify a release
 
+Use the [keyboard and dialog checklist](docs/keyboard-checklist.md) to check search, viewer navigation, and focus behavior.
+
 ```sh
 npm run typecheck
 npm run build
