@@ -13,6 +13,12 @@ npm run dev -- --port 3000
 
 Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type to filter, use Up/Down to select, and Enter to open. Engineering entries navigate to `/work/[id]`; visual entries open the media viewer. Tab reaches each link and control. Escape closes either dialog and returns focus. The viewer supports Left/Right navigation; native video controls retain their keyboard shortcuts.
 
+## Listen to the audio preview
+
+The **Vexxed (30s snippet)** section plays the first 30 seconds of the track. Select the **Vexxed.wav** file icon or the player's **Play Vexxed** button to play or pause. Audio starts only after you activate a playback control; use your device or browser volume controls to adjust loudness.
+
+To seek with a keyboard, Tab to the waveform, labelled **Seek Vexxed audio snippet**. Left/Right moves back/forward two seconds, and Space toggles playback. The **Rewind 5 seconds** and **Forward 5 seconds** buttons offer larger jumps; clicking the waveform or progress bar seeks to that position.
+
 ## Verify a release
 
 ```sh
