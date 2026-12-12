@@ -13,6 +13,12 @@ npm run dev -- --port 3000
 
 Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type to filter, use Up/Down to select, and Enter to open. Engineering entries navigate to `/work/[id]`; visual entries open the media viewer. Tab reaches each link and control. Escape closes either dialog and returns focus. The viewer supports Left/Right navigation; native video controls retain their keyboard shortcuts.
 
+## Browse projects as a list
+
+In the projects section, choose **Index** to browse the work as a list, or **Spatial** to return to the draggable table. With either view tab focused, Left/Right switches views; Home selects Spatial and End selects Index.
+
+To open the list directly, append `#work-index` to the portfolio homepage URL—for example, http://localhost:3000/#work-index during local development. This selects Index and scrolls to the projects section. Selecting a tab does not update the URL, so add the fragment explicitly when sharing the list view.
+
 ## Verify a release
 
 ```sh
