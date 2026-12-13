@@ -13,6 +13,20 @@ npm run dev -- --port 3000
 
 Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type to filter, use Up/Down to select, and Enter to open. Engineering entries navigate to `/work/[id]`; visual entries open the media viewer. Tab reaches each link and control. Escape closes either dialog and returns focus. The viewer supports Left/Right navigation; native video controls retain their keyboard shortcuts.
 
+## Try the camera demo
+
+The **AI Powered Blob Tracker** requests webcam access when you choose **Connect Camera to Open**. Use `http://localhost:3000` for local development or an HTTPS deployment; an ordinary HTTP address on your local network may not expose the browser camera API. Allow camera access when prompted. The demo requests video only (`audio: false`). Choose **Close Camera** to stop its camera tracks.
+
+Hand, face, and object identifiers load on demand from `cdn.jsdelivr.net` and `storage.googleapis.com`, so recognition needs network access even when the site runs locally. Once loaded, try holding your hands in frame or showing a double peace sign for the particle effect.
+
+If the demo does not work:
+
+- **“No camera API detected in this browser.”** Check that you are using localhost or HTTPS and a browser with webcam support.
+- **“Camera access was declined or no camera was found on this device.”** Check the site's camera permission, the operating system's browser camera permission, and whether a camera is available; then try connecting again.
+- **Live video without identifiers:** Check whether model downloads from the two hosts above are blocked or failing. The models request GPU acceleration, so also check browser graphics support. After resolving the issue, reload the page and reconnect. The “IDENTIFIERS ACTIVE” status alone does not guarantee every model loaded successfully.
+
+These behaviors are implemented in [TouchDesignerLab.tsx](src/components/TouchDesignerLab.tsx).
+
 ## Verify a release
 
 ```sh
