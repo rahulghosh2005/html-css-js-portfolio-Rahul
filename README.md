@@ -13,6 +13,14 @@ npm run dev -- --port 3000
 
 Open http://localhost:3000. Search opens with Command/Ctrl + K. In search, type to filter, use Up/Down to select, and Enter to open. Engineering entries navigate to `/work/[id]`; visual entries open the media viewer. Tab reaches each link and control. Escape closes either dialog and returns focus. The viewer supports Left/Right navigation; native video controls retain their keyboard shortcuts.
 
+## Try both colour modes
+
+The homepage header offers **professional slop mode** (the default white palette) and **rahul slop mode** (bright colour blocks). Click either button, or Tab to it and press Enter or Space. The buttons expose their selected state through `aria-pressed` in the **Site colour mode** group. The choice is held in component state and resets to professional mode on a full page reload; it does not follow the operating system's light/dark preference.
+
+When reviewing colour or typography changes, check both modes on desktop and mobile. Confirm that text, links, keyboard focus indicators, and selected project tabs remain distinguishable against their backgrounds. Switch back to professional mode and reload to check the default palette.
+
+The controls live in [ColorModeToggle.tsx](src/components/ColorModeToggle.tsx), and the palette overrides use `html[data-color-mode="rahul-slop"]` in [globals.css](src/app/globals.css).
+
 ## Verify a release
 
 ```sh
